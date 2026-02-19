@@ -1,0 +1,45 @@
+{
+    "Navigation": {
+        "home": "Home",
+        "laws": "Laws and Reforms",
+        "news": "News",
+        "about": "About"
+    },
+    "HomePage": {
+        "title": "Government Transparency",
+        "subtitle": "Access all the information regarding the laws, reforms, and news of the Argentine government clearly and accessibly to the world.",
+        "latestNews": "Latest News",
+        "highlightedLaws": "Highlighted Laws",
+        "readMore": "Read more",
+        "seeAllNews": "See all news",
+        "seeAllLaws": "See all laws"
+    },
+    "Footer": {
+        "transparency": "Transparency Portal",
+        "rights": "All rights reserved."
+    },
+    "LawsPage": {
+        "title": "Laws and Reforms",
+        "subtitle": "Explore the regulatory framework and official reforms."
+    },
+    "NewsPage": {
+        "title": "Official News",
+        "subtitle": "First-hand information about government actions."
+    },
+    "AboutPage": {
+        "title": "Transparency without borders",
+        "p1": "At the core of resilient democratic institutions lies transparency. This platform was built with the core mission of bringing the actions of the Argentine Republic's government and legislative branch closer to citizens around the world.",
+        "p2": "We guarantee that free access to information spans across multiple languages to break down barriers, providing the public with closely audited access to decrees, reforms, and political developments of historic value."
+    },
+    "Search": {
+        "placeholder": "Search by keywords, titles or contents...",
+        "noResults": "No results were found for your search.",
+        "loadMore": "Load more"
+    },
+    "Detail": {
+        "back": "Go back",
+        "similarLaws": "Similar Laws",
+        "similarNews": "Similar News",
+        "notFound": "Item not found"
+    }
+}

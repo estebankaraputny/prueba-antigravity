@@ -1,0 +1,45 @@
+{
+  "Navigation": {
+    "home": "Inicio",
+    "laws": "Leyes y Reformas",
+    "news": "Noticias",
+    "about": "Sobre la Web"
+  },
+  "HomePage": {
+    "title": "Transparencia Gubernamental",
+    "subtitle": "Accede a toda la información sobre las leyes, reformas y noticias del gobierno de la República Argentina, de forma clara y accesible para el mundo.",
+    "latestNews": "Últimas Noticias",
+    "highlightedLaws": "Leyes Destacadas",
+    "readMore": "Leer más",
+    "seeAllNews": "Ver todas las noticias",
+    "seeAllLaws": "Ver todas las leyes"
+  },
+  "Footer": {
+    "transparency": "Portal de Transparencia",
+    "rights": "Todos los derechos reservados."
+  },
+  "LawsPage": {
+    "title": "Leyes y Reformas",
+    "subtitle": "Explora el marco normativo y las reformas oficiales."
+  },
+  "NewsPage": {
+    "title": "Noticias Oficiales",
+    "subtitle": "Información de primera mano sobre las acciones de gobierno."
+  },
+  "AboutPage": {
+    "title": "Transparencia sin fronteras",
+    "p1": "En el centro de las instituciones democráticas resilientes se encuentra la transparencia. Esta plataforma se construyó con la misión principal de acercar las acciones del gobierno de la República Argentina y su aparato legislativo a los ciudadanos del mundo.",
+    "p2": "Garantizamos que el libre acceso a la información llegue en varios idiomas para romper las barreras, proveyendo al público la posibilidad de auditar de cerca todos los decretos, reformas y movimientos políticos de valor histórico."
+  },
+  "Search": {
+    "placeholder": "Buscar por palabras clave, títulos o contenido...",
+    "noResults": "No se encontraron resultados para tu búsqueda.",
+    "loadMore": "Cargar más"
+  },
+  "Detail": {
+    "back": "Volver atrás",
+    "similarLaws": "Leyes Similares",
+    "similarNews": "Noticias Relacionadas",
+    "notFound": "Artículo no encontrado"
+  }
+}
